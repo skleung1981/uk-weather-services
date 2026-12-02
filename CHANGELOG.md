@@ -1,5 +1,8 @@
 # Change Log
 
+## 0.1.8
+- Support Root Path
+
 ## 0.1.7
 - Update README.md
 - Correct the project name

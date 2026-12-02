@@ -32,4 +32,4 @@ WORKDIR /app
 COPY src/uk_weather_services/ /app/uk_weather_services/
 EXPOSE 8080
 
-CMD ["python3", "-m", "fastapi", "run", "/app/uk_weather_services/api_server/server.py", "--port", "8080"]
+CMD ["python3", "-m", "fastapi", "run", "/app/uk_weather_services/api_server/server.py", "--port", "8080", "--forwarded-allow-ips", "*"]
