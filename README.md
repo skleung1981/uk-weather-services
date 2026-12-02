@@ -16,6 +16,7 @@ It is a small python project that is used to get the UK weather data from Met Of
 
 To build the python package
 ```
+pip install build
 python -m build
 ```
 

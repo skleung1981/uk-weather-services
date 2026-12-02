@@ -10,7 +10,7 @@ from uk_weather_services.services import (
     warning_service,
 )
 
-app = FastAPI()
+app = FastAPI(root_path=os.getenv("ROOT_PATH", ""))
 
 sport_data_api_key = os.getenv('MET_OFFICE_SITE_SPECIFIC_GLOBAL_SPOT_DATA_API_KEY', '')
 warning_api_key = os.getenv('MET_OFFICE_WARNING_API_KEY', '')
